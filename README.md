@@ -14,12 +14,12 @@ x install buf
 
 ## Code insight
 
-Total: **257,158** lines of code across **2778** files in the top 5 languages.
+Total: **257,590** lines of code across **2781** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 216,633 | 35,581 | 23,815 | 1060 |
-| Protobuf | 33,820 | 18,622 | 6,377 | 1217 |
+| Go | 217,011 | 35,579 | 23,840 | 1060 |
+| Protobuf | 33,874 | 18,622 | 6,395 | 1220 |
 | Yaml | 3,152 | 19 | 9 | 451 |
 | Json | 1,351 | 0 | 1 | 27 |
 | Makefile | 1,087 | 193 | 263 | 23 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.75.0` (2026-10-22)
-- **Last commit**: 2026-11-30
+- **Last commit**: 2026-12-02
 - **Assets in release**: 58
 
 ## Popularity
 
-- **Stars**: 11,550 · **Forks**: 378 · **Open issues**: 1,042 · **Contributors**: 98
+- **Stars**: 11,552 · **Forks**: 380 · **Open issues**: 1,044 · **Contributors**: 99
 
 ## Totals (cumulative)
 
-- **Releases**: 198 · **Merged PRs**: 2834 · **Open PRs**: 4 · **Closed issues**: 989 · **Open issues**: 53 · **Commits**: 2981
+- **Releases**: 198 · **Merged PRs**: 2838 · **Open PRs**: 2 · **Closed issues**: 992 · **Open issues**: 52 · **Commits**: 2985
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 18 | 3 | 3 | 3 | 19 |
-| last60d | 2026-10-02 | 2 | 53 | 4 | 5 | 5 | 55 |
-| 90d | 2026-09-02 | 3 | 83 | 4 | 9 | 5 | 84 |
-| last180d | 2026-06-04 | 5 | 127 | 4 | 23 | 5 | 124 |
-| 360d | 2025-12-06 | 20 | 363 | 4 | 42 | 12 | 361 |
-| last720d | 2024-12-11 | 39 | 743 | 4 | 131 | 29 | 749 |
+| 30d | 2026-11-02 | 0 | 21 | 1 | 6 | 2 | 23 |
+| last60d | 2026-10-03 | 2 | 57 | 2 | 8 | 4 | 59 |
+| 90d | 2026-09-03 | 3 | 87 | 2 | 12 | 4 | 88 |
+| last180d | 2026-06-05 | 5 | 129 | 2 | 26 | 4 | 128 |
+| 360d | 2025-12-07 | 20 | 367 | 2 | 45 | 10 | 365 |
+| last720d | 2024-12-12 | 39 | 743 | 2 | 133 | 28 | 752 |
 
 ## Release assets
 
@@ -128,6 +128,18 @@ Lowest-scoring checks:
 | [sha256.txt](https://github.com/bufbuild/buf/releases/download/v1.75.0/sha256.txt) | 5.2 KiB | `other` |
 | [sha256.txt.minisig](https://github.com/bufbuild/buf/releases/download/v1.75.0/sha256.txt.minisig) | 302 B | `other` |
 
+## Distribution status
+
+Reported by **35** distros on [repology.org](https://repology.org/project/buf). **16** are ✅ on the latest upstream release, **17** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `1.75.0` | ✅ latest |
+| Homebrew | `1.75.0` | ✅ latest |
+| Nix unstable | `1.75.0` | ✅ latest |
+| Void | `1.71.0` | ⚠️ outdated |
+| Alpine edge | `1.66.1` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for buf lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `buf` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -137,4 +149,4 @@ Install metadata for buf lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T18:06:54Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T22:00:42Z._
