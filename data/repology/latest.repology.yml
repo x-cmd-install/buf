@@ -5,39 +5,6 @@
   origversion: null
   status: rolling
   summary: New way of working with Protocol Buffers
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: buf
-  binname: buf
-  visiblename: buf
-  version: 1.75.0
-  origversion: 1.75.0-1
-  status: outdated
-  summary: A tool for working with Protocol Buffers
-  licenses:
-    - Apache-2.0
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: buf
-  binname: buf
-  visiblename: buf
-  version: 1.75.0
-  origversion: 1.75.0-1
-  status: outdated
-  summary: A tool for working with Protocol Buffers
-  licenses:
-    - Apache-2.0
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: buf
-  binname: buf
-  visiblename: buf
-  version: 1.76.0
-  origversion: 1.76.0-1
-  status: newest
-  summary: A tool for working with Protocol Buffers
-  licenses:
-    - Apache-2.0
 - repo: homebrew
   srcname: buf
   visiblename: buf
@@ -69,18 +36,6 @@
   summary: Bash completions for buf
   maintainers:
     - folliekazetani@protonmail.com
-  licenses:
-    - Apache-2.0
-- repo: nix_stable_24_05
-  srcname: buf
-  visiblename: buf
-  version: 1.31.0
-  origversion: null
-  status: outdated
-  summary: Create consistent Protobuf APIs that preserve compatibility and comply with design best-practices
-  maintainers:
-    - hello+nixpkgs@j-k.io
-    - lrewega@c32.ca
   licenses:
     - Apache-2.0
 - repo: alpine_edge
@@ -239,6 +194,51 @@
     - Apache-2
   categories:
     - devel
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: buf
+  binname: buf
+  visiblename: buf
+  version: 1.75.0
+  origversion: 1.75.0-1
+  status: outdated
+  summary: A tool for working with Protocol Buffers
+  licenses:
+    - Apache-2.0
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: buf
+  binname: buf
+  visiblename: buf
+  version: 1.75.0
+  origversion: 1.75.0-1
+  status: outdated
+  summary: A tool for working with Protocol Buffers
+  licenses:
+    - Apache-2.0
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: buf
+  binname: buf
+  visiblename: buf
+  version: 1.76.0
+  origversion: 1.76.0-1
+  status: newest
+  summary: A tool for working with Protocol Buffers
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_24_05
+  srcname: buf
+  visiblename: buf
+  version: 1.31.0
+  origversion: null
+  status: outdated
+  summary: Create consistent Protobuf APIs that preserve compatibility and comply with design best-practices
+  maintainers:
+    - hello+nixpkgs@j-k.io
+    - lrewega@c32.ca
+  licenses:
+    - Apache-2.0
 - repo: nix_stable_24_11
   srcname: buf
   visiblename: buf
@@ -392,9 +392,9 @@
   srcname: devel/buf
   binname: buf
   visiblename: devel/buf
-  version: 1.75.0
-  origversion: 1.75.0nb1
-  status: outdated
+  version: 1.76.0
+  origversion: null
+  status: newest
   summary: CLI tool for working with Protocol Buffers
   maintainers:
     - pkgsrc-users@netbsd.org
