@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 11,554 · **Forks**: 381 · **Open issues**: 1,044 · **Contributors**: 99
+- **Stars**: 11,554 · **Forks**: 382 · **Open issues**: 1,044 · **Contributors**: 99
 
 ## Totals (cumulative)
 
-- **Releases**: 199 · **Merged PRs**: 2840 · **Open PRs**: 2 · **Closed issues**: 993 · **Open issues**: 51 · **Commits**: 2987
+- **Releases**: 199 · **Merged PRs**: 2840 · **Open PRs**: 6 · **Closed issues**: 993 · **Open issues**: 51 · **Commits**: 2987
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 1 | 22 | 0 | 7 | 1 | 25 |
-| last60d | 2026-10-06 | 3 | 57 | 2 | 9 | 3 | 61 |
-| 90d | 2026-09-06 | 4 | 89 | 2 | 13 | 3 | 90 |
-| last180d | 2026-06-08 | 6 | 130 | 2 | 27 | 3 | 130 |
-| 360d | 2025-12-10 | 21 | 365 | 2 | 45 | 9 | 367 |
-| last720d | 2024-12-15 | 40 | 744 | 2 | 134 | 27 | 748 |
+| 30d | 2026-11-06 | 1 | 21 | 4 | 7 | 1 | 25 |
+| last60d | 2026-10-07 | 3 | 54 | 6 | 9 | 3 | 61 |
+| 90d | 2026-09-07 | 4 | 88 | 6 | 13 | 3 | 90 |
+| last180d | 2026-06-09 | 6 | 130 | 6 | 27 | 3 | 130 |
+| 360d | 2025-12-11 | 21 | 364 | 6 | 45 | 9 | 367 |
+| last720d | 2024-12-16 | 40 | 739 | 6 | 133 | 27 | 748 |
 
 ## Release assets
 
@@ -130,7 +130,7 @@ Lowest-scoring checks:
 
 ## Distribution status
 
-Reported by **36** distros on [repology.org](https://repology.org/project/buf). **8** are ✅ on the latest upstream release, **26** are ⚠️ on an older version.
+Reported by **36** distros on [repology.org](https://repology.org/project/buf). **9** are ✅ on the latest upstream release, **25** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -149,4 +149,4 @@ Install metadata for buf lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:06:10Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:46:59Z._
