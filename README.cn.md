@@ -43,27 +43,27 @@ x install buf
 ## 发布
 
 - **最新版本**: `v1.76.0` (2026-12-03)
-- **最近提交**: 2026-12-03
+- **最近提交**: 2026-12-07
 - **Release 含资产**: 58 个
 
 ## 流行度
 
-- **Star**: 11,554 · **Fork**: 382 · **开放 issue**: 1,044 · **贡献者**: 99
+- **Star**: 11,558 · **Fork**: 382 · **开放 issue**: 1,044 · **贡献者**: 99
 
 ## 累计统计
 
-- **发布数**: 199 · **已合并 PR**: 2840 · **开放 PR**: 6 · **已关闭 issue**: 993 · **开放 issue**: 51 · **提交数**: 2987
+- **发布数**: 199 · **已合并 PR**: 2842 · **开放 PR**: 4 · **已关闭 issue**: 993 · **开放 issue**: 51 · **提交数**: 2989
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 1 | 21 | 4 | 7 | 1 | 25 |
-| last60d | 2026-10-07 | 3 | 54 | 6 | 9 | 3 | 61 |
-| 90d | 2026-09-07 | 4 | 88 | 6 | 13 | 3 | 90 |
-| last180d | 2026-06-09 | 6 | 130 | 6 | 27 | 3 | 130 |
-| 360d | 2025-12-11 | 21 | 364 | 6 | 45 | 9 | 367 |
-| last720d | 2024-12-16 | 40 | 739 | 6 | 133 | 27 | 748 |
+| 30d | 2026-11-08 | 1 | 23 | 2 | 7 | 1 | 19 |
+| last60d | 2026-10-09 | 3 | 56 | 4 | 9 | 2 | 53 |
+| 90d | 2026-09-09 | 4 | 88 | 4 | 12 | 3 | 86 |
+| last180d | 2026-06-11 | 6 | 131 | 4 | 25 | 3 | 130 |
+| 360d | 2025-12-13 | 21 | 366 | 4 | 44 | 9 | 357 |
+| last720d | 2024-12-18 | 40 | 740 | 4 | 131 | 27 | 743 |
 
 ## Release 资产
 
@@ -128,18 +128,6 @@ x install buf
 | [sha256.txt](https://github.com/bufbuild/buf/releases/download/v1.76.0/sha256.txt) | 5.2 KiB | `other` |
 | [sha256.txt.minisig](https://github.com/bufbuild/buf/releases/download/v1.76.0/sha256.txt.minisig) | 302 B | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/buf) 上共有 **36** 个发行版报告此项目。**9** 个 ✅ 已是最新上游版本，**25** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Arch | `1.76.0` | ✅ latest |
-| Homebrew | `HEAD` | 🔄 rolling |
-| Nix unstable | `1.75.0` | ⚠️ outdated |
-| Void | `1.71.0` | ⚠️ outdated |
-| Alpine edge | `1.66.1` | ⚠️ outdated |
-
 ## 改进这些数据
 
 buf 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `buf` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -149,4 +137,4 @@ buf 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261206.yml` · 2026-12-06T07:47:00Z._
+_数据快照: `data/card/261208.yml` · 2026-12-08T13:00:39Z._
