@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 11,562 · **Forks**: 383 · **Open issues**: 1,044 · **Contributors**: 99
+- **Stars**: 11,563 · **Forks**: 383 · **Open issues**: 1,044 · **Contributors**: 99
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 1 | 22 | 2 | 7 | 0 | 19 |
-| last60d | 2026-10-11 | 3 | 56 | 4 | 9 | 2 | 53 |
-| 90d | 2026-09-11 | 4 | 85 | 4 | 12 | 3 | 86 |
-| last180d | 2026-06-13 | 6 | 131 | 4 | 25 | 3 | 130 |
-| 360d | 2025-12-15 | 21 | 359 | 4 | 43 | 9 | 357 |
-| last720d | 2024-12-20 | 39 | 735 | 4 | 129 | 27 | 737 |
+| 30d | 2026-11-11 | 1 | 19 | 2 | 6 | 0 | 19 |
+| last60d | 2026-10-12 | 3 | 54 | 4 | 9 | 2 | 53 |
+| 90d | 2026-09-12 | 3 | 85 | 4 | 12 | 3 | 86 |
+| last180d | 2026-06-14 | 6 | 131 | 4 | 25 | 3 | 130 |
+| 360d | 2025-12-16 | 21 | 356 | 4 | 43 | 9 | 357 |
+| last720d | 2024-12-21 | 39 | 735 | 4 | 129 | 27 | 736 |
 
 ## Release assets
 
@@ -137,4 +137,4 @@ Install metadata for buf lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T15:51:12Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T15:17:48Z._
