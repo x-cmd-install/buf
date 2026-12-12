@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 11,563 · **Forks**: 383 · **Open issues**: 1,044 · **Contributors**: 99
+- **Stars**: 11,564 · **Forks**: 384 · **Open issues**: 1,044 · **Contributors**: 99
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 1 | 19 | 2 | 6 | 0 | 19 |
-| last60d | 2026-10-12 | 3 | 54 | 4 | 9 | 2 | 53 |
-| 90d | 2026-09-12 | 3 | 85 | 4 | 12 | 3 | 86 |
-| last180d | 2026-06-14 | 6 | 131 | 4 | 25 | 3 | 130 |
-| 360d | 2025-12-16 | 21 | 356 | 4 | 43 | 9 | 357 |
-| last720d | 2024-12-21 | 39 | 735 | 4 | 129 | 27 | 736 |
+| 30d | 2026-11-12 | 1 | 19 | 2 | 5 | 0 | 19 |
+| last60d | 2026-10-13 | 3 | 51 | 4 | 8 | 2 | 53 |
+| 90d | 2026-09-13 | 3 | 84 | 4 | 12 | 3 | 86 |
+| last180d | 2026-06-15 | 6 | 129 | 4 | 25 | 3 | 130 |
+| 360d | 2025-12-17 | 21 | 356 | 4 | 42 | 9 | 357 |
+| last720d | 2024-12-22 | 39 | 735 | 4 | 129 | 27 | 736 |
 
 ## Release assets
 
@@ -128,6 +128,18 @@ Lowest-scoring checks:
 | [sha256.txt](https://github.com/bufbuild/buf/releases/download/v1.76.0/sha256.txt) | 5.2 KiB | `other` |
 | [sha256.txt.minisig](https://github.com/bufbuild/buf/releases/download/v1.76.0/sha256.txt.minisig) | 302 B | `other` |
 
+## Distribution status
+
+Reported by **36** distros on [repology.org](https://repology.org/project/buf). **16** are ✅ on the latest upstream release, **18** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `1.76.0` | ✅ latest |
+| Homebrew | `1.76.0` | ✅ latest |
+| Nix unstable | `1.76.0` | ✅ latest |
+| Void | `1.76.0` | ✅ latest |
+| Alpine edge | `1.66.1` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for buf lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `buf` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -137,4 +149,4 @@ Install metadata for buf lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:17:48Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T14:57:40Z._
