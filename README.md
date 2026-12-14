@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 11,562 · **Forks**: 384 · **Open issues**: 1,044 · **Contributors**: 99
+- **Stars**: 11,563 · **Forks**: 384 · **Open issues**: 1,044 · **Contributors**: 99
 
 ## Totals (cumulative)
 
-- **Releases**: 199 · **Merged PRs**: 2842 · **Open PRs**: 10 · **Closed issues**: 993 · **Open issues**: 51 · **Commits**: 2989
+- **Releases**: 199 · **Merged PRs**: 2842 · **Open PRs**: 11 · **Closed issues**: 993 · **Open issues**: 51 · **Commits**: 2989
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 1 | 18 | 8 | 5 | 0 | 16 |
-| last60d | 2026-10-14 | 3 | 47 | 10 | 8 | 2 | 41 |
-| 90d | 2026-09-14 | 3 | 83 | 10 | 12 | 3 | 80 |
-| last180d | 2026-06-16 | 6 | 127 | 10 | 24 | 3 | 126 |
-| 360d | 2025-12-18 | 21 | 356 | 10 | 42 | 9 | 353 |
-| last720d | 2024-12-23 | 39 | 734 | 10 | 129 | 27 | 736 |
+| 30d | 2026-11-14 | 1 | 18 | 9 | 5 | 0 | 16 |
+| last60d | 2026-10-15 | 2 | 44 | 11 | 8 | 2 | 41 |
+| 90d | 2026-09-15 | 3 | 81 | 11 | 12 | 3 | 80 |
+| last180d | 2026-06-17 | 5 | 127 | 11 | 24 | 3 | 126 |
+| 360d | 2025-12-19 | 21 | 356 | 11 | 41 | 9 | 353 |
+| last720d | 2024-12-24 | 39 | 734 | 11 | 129 | 27 | 735 |
 
 ## Release assets
 
@@ -137,4 +137,4 @@ Install metadata for buf lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:02:55Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T14:35:48Z._
