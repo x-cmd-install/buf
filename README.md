@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.76.0` (2026-12-03)
-- **Last commit**: 2026-12-07
+- **Last commit**: 2026-12-14
 - **Assets in release**: 58
 
 ## Popularity
 
-- **Stars**: 11,563 · **Forks**: 384 · **Open issues**: 1,044 · **Contributors**: 99
+- **Stars**: 11,563 · **Forks**: 383 · **Open issues**: 1,044 · **Contributors**: 99
 
 ## Totals (cumulative)
 
-- **Releases**: 199 · **Merged PRs**: 2842 · **Open PRs**: 11 · **Closed issues**: 993 · **Open issues**: 51 · **Commits**: 2989
+- **Releases**: 199 · **Merged PRs**: 2843 · **Open PRs**: 5 · **Closed issues**: 993 · **Open issues**: 51 · **Commits**: 2990
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 1 | 18 | 9 | 5 | 0 | 16 |
-| last60d | 2026-10-15 | 2 | 44 | 11 | 8 | 2 | 41 |
-| 90d | 2026-09-15 | 3 | 81 | 11 | 12 | 3 | 80 |
-| last180d | 2026-06-17 | 5 | 127 | 11 | 24 | 3 | 126 |
-| 360d | 2025-12-19 | 21 | 356 | 11 | 41 | 9 | 353 |
-| last720d | 2024-12-24 | 39 | 734 | 11 | 129 | 27 | 735 |
+| 30d | 2026-11-15 | 1 | 19 | 3 | 5 | 0 | 17 |
+| last60d | 2026-10-16 | 2 | 45 | 5 | 8 | 2 | 42 |
+| 90d | 2026-09-16 | 3 | 78 | 5 | 12 | 3 | 81 |
+| last180d | 2026-06-18 | 5 | 128 | 5 | 24 | 3 | 127 |
+| 360d | 2025-12-20 | 21 | 357 | 5 | 41 | 9 | 354 |
+| last720d | 2024-12-25 | 39 | 735 | 5 | 129 | 27 | 736 |
 
 ## Release assets
 
@@ -128,6 +128,18 @@ Lowest-scoring checks:
 | [sha256.txt](https://github.com/bufbuild/buf/releases/download/v1.76.0/sha256.txt) | 5.2 KiB | `other` |
 | [sha256.txt.minisig](https://github.com/bufbuild/buf/releases/download/v1.76.0/sha256.txt.minisig) | 302 B | `other` |
 
+## Distribution status
+
+Reported by **36** distros on [repology.org](https://repology.org/project/buf). **16** are ✅ on the latest upstream release, **18** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `1.76.0` | ✅ latest |
+| Homebrew | `1.76.0` | ✅ latest |
+| Nix unstable | `1.76.0` | ✅ latest |
+| Void | `1.76.0` | ✅ latest |
+| Alpine edge | `1.66.1` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for buf lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `buf` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -137,4 +149,4 @@ Install metadata for buf lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:35:48Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T19:47:25Z._
