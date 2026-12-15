@@ -131,6 +131,19 @@
     - buf@aur
   licenses:
     - Apache
+- repo: void_x86_64
+  subrepo: x86_64
+  srcname: buf
+  binname: buf
+  visiblename: buf
+  version: 1.76.0
+  origversion: 1.76.0_1
+  status: newest
+  summary: Protobuf language server
+  maintainers:
+    - bnyro@tutanota.com
+  licenses:
+    - Apache-2.0
 - repo: aur
   srcname: buf-git
   binname: buf-git
@@ -381,7 +394,7 @@
   binname: buf
   visiblename: devel/buf
   version: 1.72.0
-  origversion: 1.72.0nb6
+  origversion: 1.72.0nb7
   status: outdated
   summary: CLI tool for working with Protocol Buffers
   maintainers:
@@ -429,16 +442,3 @@
   summary: A new way of working with Protocol Buffers
   maintainers:
     - termux@github
-- repo: void_x86_64
-  subrepo: x86_64
-  srcname: buf
-  binname: buf
-  visiblename: buf
-  version: 1.76.0
-  origversion: 1.76.0_1
-  status: newest
-  summary: Protobuf language server
-  maintainers:
-    - bnyro@tutanota.com
-  licenses:
-    - Apache-2.0
