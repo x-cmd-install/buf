@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.76.0` (2026-12-03)
-- **Last commit**: 2026-12-17
+- **Last commit**: 2026-12-18
 - **Assets in release**: 58
 
 ## Popularity
 
-- **Stars**: 11,570 · **Forks**: 385 · **Open issues**: 1,045 · **Contributors**: 99
+- **Stars**: 11,572 · **Forks**: 386 · **Open issues**: 1,045 · **Contributors**: 99
 
 ## Totals (cumulative)
 
-- **Releases**: 199 · **Merged PRs**: 2845 · **Open PRs**: 5 · **Closed issues**: 994 · **Open issues**: 51 · **Commits**: 2992
+- **Releases**: 199 · **Merged PRs**: 2846 · **Open PRs**: 6 · **Closed issues**: 994 · **Open issues**: 51 · **Commits**: 2993
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 1 | 19 | 3 | 6 | 0 | 19 |
-| last60d | 2026-10-19 | 2 | 43 | 5 | 9 | 2 | 44 |
-| 90d | 2026-09-19 | 3 | 78 | 5 | 13 | 3 | 83 |
-| last180d | 2026-06-21 | 5 | 130 | 5 | 25 | 3 | 129 |
-| 360d | 2025-12-23 | 21 | 356 | 5 | 42 | 9 | 356 |
-| last720d | 2024-12-28 | 39 | 734 | 5 | 130 | 27 | 735 |
+| 30d | 2026-11-19 | 1 | 19 | 4 | 6 | 0 | 20 |
+| last60d | 2026-10-20 | 2 | 42 | 6 | 9 | 1 | 45 |
+| 90d | 2026-09-20 | 3 | 79 | 6 | 13 | 3 | 84 |
+| last180d | 2026-06-22 | 5 | 130 | 6 | 25 | 3 | 130 |
+| 360d | 2025-12-24 | 21 | 357 | 6 | 42 | 9 | 357 |
+| last720d | 2024-12-29 | 39 | 735 | 6 | 130 | 27 | 736 |
 
 ## Release assets
 
@@ -137,4 +137,4 @@ Install metadata for buf lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:31:42Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:23:07Z._
