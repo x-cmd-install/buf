@@ -14,13 +14,13 @@ x install buf
 
 ## Code insight
 
-Total: **257,922** lines of code across **2785** files in the top 5 languages.
+Total: **258,048** lines of code across **2793** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 217,212 | 35,598 | 23,836 | 1063 |
+| Go | 217,270 | 35,606 | 23,843 | 1063 |
 | Protobuf | 33,996 | 18,648 | 6,417 | 1221 |
-| Yaml | 3,152 | 19 | 9 | 451 |
+| Yaml | 3,220 | 19 | 9 | 459 |
 | Json | 1,351 | 0 | 1 | 27 |
 | Makefile | 1,096 | 193 | 263 | 23 |
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.76.0` (2026-12-03)
-- **Last commit**: 2026-12-23
+- **Last commit**: 2026-12-24
 - **Assets in release**: 58
 
 ## Popularity
 
-- **Stars**: 11,576 · **Forks**: 387 · **Open issues**: 1,048 · **Contributors**: 99
+- **Stars**: 11,579 · **Forks**: 387 · **Open issues**: 1,049 · **Contributors**: 99
 
 ## Totals (cumulative)
 
-- **Releases**: 199 · **Merged PRs**: 2849 · **Open PRs**: 12 · **Closed issues**: 994 · **Open issues**: 54 · **Commits**: 2996
+- **Releases**: 199 · **Merged PRs**: 2852 · **Open PRs**: 8 · **Closed issues**: 995 · **Open issues**: 54 · **Commits**: 2999
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 1 | 16 | 10 | 3 | 3 | 18 |
-| last60d | 2026-10-25 | 1 | 36 | 11 | 8 | 4 | 39 |
-| 90d | 2026-09-25 | 3 | 75 | 12 | 11 | 6 | 80 |
-| last180d | 2026-06-27 | 5 | 133 | 12 | 24 | 6 | 133 |
-| 360d | 2025-12-29 | 21 | 354 | 12 | 42 | 12 | 353 |
-| last720d | 2025-01-03 | 39 | 734 | 12 | 130 | 30 | 734 |
+| 30d | 2026-11-25 | 1 | 19 | 6 | 4 | 3 | 21 |
+| last60d | 2026-10-26 | 1 | 39 | 7 | 9 | 4 | 42 |
+| 90d | 2026-09-26 | 3 | 78 | 8 | 12 | 6 | 83 |
+| last180d | 2026-06-28 | 5 | 136 | 8 | 25 | 6 | 136 |
+| 360d | 2025-12-30 | 19 | 357 | 8 | 43 | 12 | 356 |
+| last720d | 2025-01-04 | 39 | 737 | 8 | 131 | 30 | 737 |
 
 ## Release assets
 
@@ -137,4 +137,4 @@ Install metadata for buf lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:16:53Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T06:17:36Z._
